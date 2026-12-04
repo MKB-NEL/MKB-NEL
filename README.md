@@ -48,6 +48,18 @@
       <a href="https://deeplearn.vercel.app/"><img src="https://img.shields.io/badge/View_Live-000000?style=flat-square&logo=vercel&logoColor=white" alt="Live"></a>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>⫘ Plipp</h3>
+      <p>Plipp is a free link-in-bio tool for Rwandan creators. Claim your URL, build a page with a visual editor, and share it everywhere.</p>
+      <a href="https://www.plipp.lol/"><img src="https://img.shields.io/badge/View_Live-000000?style=flat-square&logo=vercel&logoColor=white" alt="Live"></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🖥️ PIReactive Digital Techs</h3>
+      <p>PIReactive (also listed as PIReactive Digital Techs) is a tech company founded in early 2022 in Rwanda that builds websites, mobile apps, and digital products.</p>
+      <a href="https://pireactive.vercel.app/"><img src="https://img.shields.io/badge/View_Live-000000?style=flat-square&logo=vercel&logoColor=white" alt="Live"></a>
+    </td>
+  </tr>
 </table>
 
 <br>
