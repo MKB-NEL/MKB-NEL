@@ -29,6 +29,7 @@
       <h3>⚡ Menos <em>(In Progress)</em></h3>
       <p>A premium, dark-mode SaaS tool that automates social media posting to Facebook and Instagram. Built with React, Vercel, and Supabase.</p>
       <img src="https://img.shields.io/badge/Status-Building_🚧-39FF14?style=flat-square&logoColor=black" alt="Status">
+      <a href="https://menos.besoila.com/"><img src="https://img.shields.io/badge/View_Live-000000?style=flat-square&logo=netlify&logoColor=white" alt="Live"></a>
     </td>
     <td width="50%" valign="top">
       <h3>🏘️ KAMBA Forum</h3>
