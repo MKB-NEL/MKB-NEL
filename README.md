@@ -24,6 +24,14 @@
 ## 🚀 Projects & Creations
 
 <table>
+    <tr>
+    <td width="50%" valign="top">
+      <h3>👥 Unisober <em>Live</em></h3>
+      <p>Talk in communities. Join your university. Read the news that matters.</p>
+      <img src="https://img.shields.io/badge/Status-Building_🚧-39FF14?style=flat-square&logoColor=black" alt="Status">
+      <a href="https://unisober.vercel.app/"><img src="https://img.shields.io/badge/View_Live-000000?style=flat-square&logo=netlify&logoColor=white" alt="Live"></a>
+    </td>
+  </tr>
   <tr>
     <td width="50%" valign="top">
       <h3>⚡ Menos <em>(In Progress)</em></h3>
